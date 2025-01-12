@@ -1,0 +1,18 @@
+/* Add your global styles here */
+
+/* Example styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+html::-webkit-scrollbar {
+  width: 0px;
+  /* Width of the scrollbar */
+}
+
